@@ -1,0 +1,80 @@
+.add-employee h1 {
+  margin-bottom: 0.35rem;
+}
+
+.add-employee-intro {
+  margin: 0 0 1.25rem;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.add-employee-banner {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.add-employee-banner-success {
+  background: #e8f5e9;
+  border: 1px solid #81c784;
+  color: #2e7d32;
+}
+
+.add-employee-banner-error {
+  background: #ffebee;
+  border: 1px solid #e57373;
+  color: #b71c1c;
+}
+
+.add-employee-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 480px;
+}
+
+.add-employee-field label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.add-employee-field input,
+.add-employee-field select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.add-employee-field input:focus,
+.add-employee-field select:focus {
+  outline: 2px solid #1a5fb4;
+  outline-offset: 1px;
+}
+
+.add-employee-field-error {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: #b71c1c;
+}
+
+.add-employee-submit {
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.25rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #1a5fb4;
+  color: #fff;
+  cursor: pointer;
+  justify-self: start;
+}
+
+.add-employee-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

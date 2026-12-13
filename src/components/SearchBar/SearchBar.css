@@ -1,0 +1,24 @@
+.search-bar {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-bar-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.search-bar-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.search-bar-input:focus {
+  outline: 2px solid #1a5fb4;
+  outline-offset: 1px;
+}

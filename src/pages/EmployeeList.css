@@ -1,0 +1,70 @@
+.employee-list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.employee-list-header h1 {
+  margin: 0;
+}
+
+.employee-list-meta {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.employee-list-controls {
+  margin-bottom: 1rem;
+}
+
+.employee-list-error,
+.employee-list-warning {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.employee-list-error {
+  border: 1px solid #e57373;
+  background: #ffebee;
+  color: #b71c1c;
+}
+
+.employee-list-warning {
+  border: 1px solid #ffb74d;
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.employee-list-warning p {
+  margin: 0;
+}
+
+.employee-list-error p {
+  margin: 0 0 0.75rem;
+}
+
+.employee-list-retry {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid #b71c1c;
+  border-radius: 6px;
+  background: #fff;
+  color: #b71c1c;
+  cursor: pointer;
+}
+
+.employee-list-refreshing {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.employee-list-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #555;
+}
